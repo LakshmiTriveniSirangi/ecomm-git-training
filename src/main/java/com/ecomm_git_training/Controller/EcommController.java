@@ -12,5 +12,10 @@ public class EcommController {
 		return "Ecomm API working";
 	}
 	
+	@GetMapping
+	public String developer2() {
+		return "Developer2 branch";
+	}
+	
 
 }
